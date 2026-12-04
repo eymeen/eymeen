@@ -39,13 +39,6 @@ analytics
 ```
 
 
-<p align="center">
-  <a href="https://user-badge.committers.top/syria/eymeen"> <img src="https://user-badge.committers.top/syria/eymeen.svg"> </a> <br>
-  <a href="https://user-badge.committers.top/turkey/eymeen"> <img src="https://user-badge.committers.top/turkey/eymeen.svg"> </a>
-</p>
-
-
-
 --- 
 <div align="center">
 <a href="https://instagram.com/aymxneid" target="_blank">
